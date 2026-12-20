@@ -1,0 +1,9 @@
+{
+  "name": "conductor-demo",
+  "private": true,
+  "workspaces": ["account-service", "profile-api", "web"],
+  "scripts": {
+    "dev": "./dev.sh full",
+    "staging": "./staging.sh"
+  }
+}
